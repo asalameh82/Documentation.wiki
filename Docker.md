@@ -6,7 +6,7 @@
 OR
 `wget -qO- https://get.docker.com |sh`
 # Working with Docker!
-`sudo docker run hello-world`
-* to run docker using example user do the following : `sudo usermod -a -G docker example`
-
+* to run docker using example user do the following: `sudo usermod -a -G docker example`
+* to check docker installation do the following: `docker version`
+* to run hello world container do the following: `sudo docker run hello-world`
 
