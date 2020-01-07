@@ -9,4 +9,6 @@
 * to run docker using example user do the following: `sudo usermod -a -G docker example`
 * to check docker installation do the following: `docker version`
 * to run hello world container do the following: `sudo docker run hello-world`
-
+* to list docker images: `sudo docker images`
+* to pull docker image: `sudo docker pull ubuntu:16.04`
+* to show image hash ID: `sudo docker images --no-trunc`
