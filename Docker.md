@@ -13,7 +13,7 @@
 * to pull docker image: `sudo docker pull ubuntu:16.04`
 * to show image hash ID: `sudo docker images --no-trunc`
 # How to build a new image/container
-1- create a new file called "dockerfile"
+1- create a new file called "dockerfile" \
 2- add the below instructions to the file
 * `FROM ubuntu:18:04` <- tell what is the source image 
 * `LABEL maintainer asalameh82@gmail.com` <- tell who is the support
