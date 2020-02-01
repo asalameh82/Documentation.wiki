@@ -12,3 +12,11 @@
 * to list docker images: `sudo docker images`
 * to pull docker image: `sudo docker pull ubuntu:16.04`
 * to show image hash ID: `sudo docker images --no-trunc`
+# How to build a new image/container
+1- create a new file called "dockerfile"
+2- add the below instructions to the file
+* `FROM ubuntu:18:04` <- tell what is the source image 
+* `LABEL maintainer asalameh82@gmail.com` <- tell who is the support
+* `RUN apt-get update && apt-get -y upgrade` <- to update the image to the latest
+* `RUN apt-get -y install python3` <- to install python
+3- `docker build dockerfile` <- to build the image
