@@ -18,5 +18,5 @@
 * `FROM ubuntu:18:04` <- tell what is the source image 
 * `LABEL maintainer asalameh82@gmail.com` <- tell who is the support
 * `RUN apt-get update && apt-get -y upgrade` <- to update the image to the latest
-* `RUN apt-get -y install python3` <- to install python
+* `RUN apt-get -y install python3` <- to install python \
 3- `docker build dockerfile` <- to build the image
