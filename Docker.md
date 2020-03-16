@@ -15,11 +15,11 @@
 # Search for images and tags
 * to search for images in docker hub : `docker search ubuntu`
 * to list all tags for specific image you need to do the following:
-1. install jq(light weight JSON processor)
+ 1. install jq(light weight JSON processor)
 * ` sudo yum -y install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm `
 * ` sudo yum install jq -y `
 * ` jq -Version `
-2. Run script to List all Tags
+ 2. Run script to List all Tags
 `i=0 ; while [ $? == 0 ]; do     i=$((i+1));    curl https://registry.hub.docker.com/v2/repositories/library/debian/tags/?page=$i 2>/dev/null|jq '."results"[]["name"]';  done`
 # How to build a new image/container
 1. create a new file called `dockerfile` \
