@@ -22,7 +22,7 @@
  2. Run script to List all Tags
 `i=0 ; while [ $? == 0 ]; do     i=$((i+1));    curl https://registry.hub.docker.com/v2/repositories/library/debian/tags/?page=$i 2>/dev/null|jq '."results"[]["name"]';  done`
 # How to build a new image/container
-1. create a new file called `dockerfile` \
+1. create a new file called `vim Dockerfile` \
 2. add the below instructions to the file
 * `FROM ubuntu:18:04` <- tell what is the source image 
 * `LABEL maintainer asalameh82@gmail.com` <- tell who is the support
